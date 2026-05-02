@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+nohup.out
+
+# Large experiment outputs (recommended to keep out of git)
+outputs/
+results/
+bad_results/
+smoke_test_data/
+
+# Spreadsheets / model outputs (keep only curated examples if needed)
+*.xlsx
+*.xls
+*.csv
+*.jsonl
+
+# Large datasets and archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.pth
+*.pt
+*.bin
+*.ckpt
+*.safetensors
+
+# Images and generated assets (usually too large)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+
+# Specific ignored folders for this project
+autodl-tmp/
+VLMEvalKit/
+dataset_builder/outputs_public_subset_v1/
+experiment_suite/outputs/
+
+# Secrets
+.env
+*.env
