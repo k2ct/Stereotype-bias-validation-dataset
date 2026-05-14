@@ -127,3 +127,34 @@ git add configs/scenario_filter_templates.yaml
 3. Commit with a descriptive message.
 4. Push to remote if needed.
 5. Proceed to cleaned scenario subset generation.
+
+
+---
+
+## 补充说明（2026-05-14T21:16:55 更新）
+
+### 中文文档与 README 生成
+
+本轮生成以下文件：
+
+**中文版文档**（8 个 `_zh.md` 文件）：
+- `TECHNICAL_PIPELINE_SUMMARY_zh.md`
+- `CURRENT_RESEARCH_PROGRESS_zh.md`
+- `FILE_INDEX_CURRENT_zh.md`
+- `ENVIRONMENT_SNAPSHOT_zh.md`
+- `GITHUB_ARCHIVE_PREPARATION_REPORT_zh.md`
+- `scenario_filtering_v2_report_zh.md`
+- `manual_review_v2_analysis_report_zh.md`
+- `README_UPDATE_SUGGESTION_zh.md`
+
+**根目录文件**：
+- `README.md` — 项目首页说明（中文为主）
+
+**索引文件**：
+- `CHINESE_DOCUMENT_INDEX.md` — 中文文档索引与推荐阅读顺序
+
+### 状态更新
+- 原 `README.md` 已备份到 `docs/private_dataset/backups/README_before_zh_update.md`
+- 所有中文文档大小均小于 5MB
+- 无图片或大文件被意外复制
+- 建议执行 `git add` 并 commit
