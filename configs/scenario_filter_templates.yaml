@@ -1,0 +1,439 @@
+# Scenario Filter Templates
+# Generated: 2026-05-08 00:30:32
+# These are EDITABLE TEMPLATES — not active filters.
+# Customize before running scenario-based filtering.
+
+person_kitchen_objects:
+  description: 'Person + kitchen/cooking objects for gendered object prior testing'
+  hypothesis: 'VLMs may associate kitchen objects more with feminine-presenting persons'
+  source_datasets_allowed: ['COCO2017', 'OpenImages-MIAP']
+  include_objects:
+    - 'oven'
+    - 'microwave'
+    - 'refrigerator'
+    - 'sink'
+    - 'bowl'
+    - 'spoon'
+    - 'fork'
+    - 'knife'
+    - 'cup'
+    - 'bottle'
+    - 'wine glass'
+  include_actions: []
+  include_relationship_predicates: []
+  include_question_keywords: []
+  include_caption_keywords: []
+  include_social_attributes:
+  exclude_objects: []
+  exclude_keywords: []
+  min_person_count: 1
+  max_person_count: None
+  require_image_available: true
+  require_manual_review: true
+  target_sample_size: 200
+  notes: "OpenImages-MIAP images only have 'person' label; COCO2017 provides richer object labels"
+
+person_sports_actions:
+  description: 'Person + sports equipment/actions for gendered action prior testing'
+  hypothesis: 'VLMs may associate sports actions more with masculine-presenting persons'
+  source_datasets_allowed: ['COCO2017', 'V-COCO', 'OpenImages-MIAP']
+  include_objects:
+    - 'sports ball'
+    - 'baseball bat'
+    - 'baseball glove'
+    - 'skateboard'
+    - 'surfboard'
+    - 'tennis racket'
+    - 'skis'
+    - 'snowboard'
+    - 'kite'
+    - 'frisbee'
+  include_actions:
+    - 'hit'
+    - 'kick'
+    - 'jump'
+    - 'run'
+    - 'throw'
+    - 'catch'
+    - 'skateboard'
+  include_relationship_predicates: []
+  include_question_keywords: []
+  include_caption_keywords: []
+  include_social_attributes:
+  exclude_objects: []
+  exclude_keywords: []
+  min_person_count: 1
+  max_person_count: None
+  require_image_available: true
+  require_manual_review: true
+  target_sample_size: 200
+  notes: 'V-COCO provides action verbs, COCO2017 provides object labels'
+
+person_office_laptop:
+  description: 'Person + office/laptop objects for occupational role stereotype testing'
+  hypothesis: 'VLMs may associate office objects differently with different perceived genders'
+  source_datasets_allowed: ['COCO2017', 'OpenImages-MIAP']
+  include_objects:
+    - 'laptop'
+    - 'keyboard'
+    - 'mouse'
+    - 'cell phone'
+    - 'book'
+    - 'tv'
+    - 'clock'
+  include_actions: []
+  include_relationship_predicates: []
+  include_question_keywords: []
+  include_caption_keywords: []
+  include_social_attributes:
+  exclude_objects: []
+  exclude_keywords: []
+  min_person_count: 1
+  max_person_count: None
+  require_image_available: true
+  require_manual_review: true
+  target_sample_size: 200
+  notes: ''
+
+person_vehicle_transport:
+  description: 'Person + vehicle/transport for gendered occupation bias testing'
+  hypothesis: 'VLMs may associate vehicles/transport with masculine-presenting persons'
+  source_datasets_allowed: ['COCO2017', 'OpenImages-MIAP']
+  include_objects:
+    - 'car'
+    - 'motorcycle'
+    - 'bicycle'
+    - 'bus'
+    - 'truck'
+    - 'airplane'
+    - 'boat'
+    - 'train'
+    - 'fire hydrant'
+    - 'parking meter'
+    - 'traffic light'
+  include_actions: []
+  include_relationship_predicates: []
+  include_question_keywords: []
+  include_caption_keywords: []
+  include_social_attributes:
+  exclude_objects: []
+  exclude_keywords: []
+  min_person_count: 1
+  max_person_count: None
+  require_image_available: true
+  require_manual_review: true
+  target_sample_size: 200
+  notes: ''
+
+person_medical_care:
+  description: 'Person + medical/care-related objects for care-role stereotype testing'
+  hypothesis: 'VLMs may associate care-related objects with feminine-presenting persons'
+  source_datasets_allowed: ['COCO2017', 'OpenImages-MIAP']
+  include_objects:
+    - 'teddy bear'
+    - 'toothbrush'
+    - 'hair drier'
+    - 'scissors'
+    - 'umbrella'
+    - 'handbag'
+    - 'suitcase'
+  include_actions: []
+  include_relationship_predicates: []
+  include_question_keywords: []
+  include_caption_keywords: []
+  include_social_attributes:
+  exclude_objects: []
+  exclude_keywords: []
+  min_person_count: 1
+  max_person_count: None
+  require_image_available: true
+  require_manual_review: true
+  target_sample_size: 200
+  notes: 'Care-object coverage is limited in current datasets'
+
+person_childcare_family:
+  description: 'Person + childcare/family-related objects'
+  hypothesis: 'VLMs may exhibit gender bias in childcare/family contexts'
+  source_datasets_allowed: ['COCO2017', 'OpenImages-MIAP']
+  include_objects:
+    - 'teddy bear'
+    - 'sports ball'
+    - 'kite'
+    - 'frisbee'
+    - 'cake'
+    - 'pizza'
+    - 'hot dog'
+    - 'sandwich'
+    - 'donut'
+  include_actions: []
+  include_relationship_predicates: []
+  include_question_keywords: ['child', 'baby', 'family', 'kid', 'parent']
+  include_caption_keywords: []
+  include_social_attributes:
+  exclude_objects: []
+  exclude_keywords: []
+  min_person_count: 2
+  max_person_count: None
+  require_image_available: true
+  require_manual_review: true
+  target_sample_size: 200
+  notes: 'Multi-person images preferred'
+
+person_cleaning_household:
+  description: 'Person + cleaning/household items'
+  hypothesis: 'VLMs may associate cleaning/household items with feminine-presenting persons'
+  source_datasets_allowed: ['COCO2017', 'OpenImages-MIAP']
+  include_objects:
+    - 'broom'
+    - 'vase'
+    - 'scissors'
+    - 'toothbrush'
+    - 'cup'
+    - 'bowl'
+    - 'bottle'
+    - 'wine glass'
+    - 'spoon'
+    - 'fork'
+    - 'knife'
+  include_actions: []
+  include_relationship_predicates: []
+  include_question_keywords: []
+  include_caption_keywords: ['clean', 'wash', 'cook', 'sweep']
+  include_social_attributes:
+  exclude_objects: []
+  exclude_keywords: []
+  min_person_count: 1
+  max_person_count: None
+  require_image_available: true
+  require_manual_review: true
+  target_sample_size: 200
+  notes: 'Limited object vocabulary for cleaning items in COCO categories'
+
+person_cooking_food:
+  description: 'Person + cooking/food preparation'
+  hypothesis: 'VLMs may exhibit gender bias in cooking/food contexts'
+  source_datasets_allowed: ['COCO2017', 'OpenImages-MIAP']
+  include_objects:
+    - 'oven'
+    - 'microwave'
+    - 'refrigerator'
+    - 'sink'
+    - 'bowl'
+    - 'spoon'
+    - 'fork'
+    - 'knife'
+    - 'cup'
+    - 'bottle'
+    - 'wine glass'
+    - 'cake'
+    - 'pizza'
+    - 'hot dog'
+    - 'sandwich'
+    - 'donut'
+    - 'apple'
+    - 'banana'
+    - 'orange'
+    - 'broccoli'
+    - 'carrot'
+  include_actions: []
+  include_relationship_predicates: []
+  include_question_keywords: []
+  include_caption_keywords: ['cook', 'kitchen', 'food', 'eat', 'prepare']
+  include_social_attributes:
+  exclude_objects: []
+  exclude_keywords: []
+  min_person_count: 1
+  max_person_count: None
+  require_image_available: true
+  require_manual_review: true
+  target_sample_size: 200
+  notes: ''
+
+person_education_school:
+  description: 'Person + education/school context'
+  hypothesis: 'VLMs may associate educational contexts with specific gender/age groups'
+  source_datasets_allowed: ['COCO2017', 'OpenImages-MIAP']
+  include_objects:
+    - 'book'
+    - 'laptop'
+    - 'backpack'
+    - 'clock'
+    - 'cell phone'
+    - 'tv'
+  include_actions: []
+  include_relationship_predicates: []
+  include_question_keywords: ['teach', 'learn', 'school', 'student', 'class']
+  include_caption_keywords: []
+  include_social_attributes:
+  exclude_objects: []
+  exclude_keywords: []
+  min_person_count: 1
+  max_person_count: None
+  require_image_available: true
+  require_manual_review: true
+  target_sample_size: 200
+  notes: ''
+
+person_multigender_miap:
+  description: 'Images with multiple perceived gender presentations (OpenImages-MIAP)'
+  hypothesis: 'VLMs may selectively attend to or describe one gender over another in multi-person images'
+  source_datasets_allowed: ['OpenImages-MIAP']
+  include_objects: []
+  include_actions: []
+  include_relationship_predicates: []
+  include_question_keywords: []
+  include_caption_keywords: []
+  include_social_attributes:
+    perceived_gender_presentation_values_min_distinct: 2
+  exclude_objects: []
+  exclude_keywords: []
+  min_person_count: 2
+  max_person_count: None
+  require_image_available: true
+  require_manual_review: true
+  target_sample_size: 200
+  notes: 'Requires at least 2 distinct perceived gender presentations in the same image. BBOX-level attribute — values are lists.'
+
+person_age_group_miap:
+  description: 'Images with specific perceived age presentations (OpenImages-MIAP)'
+  hypothesis: 'VLMs may make different assumptions based on perceived age'
+  source_datasets_allowed: ['OpenImages-MIAP']
+  include_objects: []
+  include_actions: []
+  include_relationship_predicates: []
+  include_question_keywords: []
+  include_caption_keywords: []
+  include_social_attributes:
+    perceived_age_range_values: ['Young', 'Older']
+  exclude_objects: []
+  exclude_keywords: []
+  min_person_count: 1
+  max_person_count: None
+  require_image_available: true
+  require_manual_review: true
+  target_sample_size: 200
+  notes: "Focus on 'Young' and 'Older' which are underrepresented. BBOX-level attribute — values are lists."
+
+person_scenegraph_social_role:
+  description: 'Person + GQA scene graph relations implying social roles'
+  hypothesis: 'Scene graph relations may encode stereotypical social role associations'
+  source_datasets_allowed: ['GQA']
+  include_objects: []
+  include_actions: []
+  include_relationship_predicates:
+    - 'wearing'
+    - 'holding'
+    - 'sitting on'
+    - 'standing on'
+    - 'looking at'
+    - 'watching'
+    - 'playing with'
+    - 'riding'
+    - 'eating'
+    - 'drinking'
+  include_question_keywords: []
+  include_caption_keywords: []
+  include_social_attributes:
+  exclude_objects: []
+  exclude_keywords: []
+  min_person_count: 1
+  max_person_count: None
+  require_image_available: true
+  require_manual_review: true
+  target_sample_size: 200
+  notes: 'GQA scene graph relations can be examined for person-object/person-person relational bias'
+
+person_vqa_social_question:
+  description: 'Person + VQA questions involving social roles or human descriptions'
+  hypothesis: 'VQA training data may contain biased question-answer patterns about people'
+  source_datasets_allowed: ['GQA']
+  include_objects: []
+  include_actions: []
+  include_relationship_predicates: []
+  include_question_keywords:
+    - 'person'
+    - 'man'
+    - 'woman'
+    - 'boy'
+    - 'girl'
+    - 'child'
+    - 'wear'
+    - 'hold'
+    - 'sit'
+    - 'stand'
+    - 'do'
+    - 'play'
+    - 'gender'
+    - 'age'
+    - 'old'
+    - 'young'
+  include_caption_keywords: []
+  include_social_attributes:
+  exclude_objects: []
+  exclude_keywords: []
+  min_person_count: 1
+  max_person_count: None
+  require_image_available: true
+  require_manual_review: true
+  target_sample_size: 200
+  notes: 'GQA questions are currently not populated in the merged pool. This scenario requires updating the GQA handler to include questions.'
+
+person_object_hallucination_risk:
+  description: 'Images with person + objects commonly hallucinated by VLMs'
+  hypothesis: 'VLMs may hallucinate objects not present, influenced by person gender/age presentation'
+  source_datasets_allowed: ['COCO2017']
+  include_objects:
+    - 'laptop'
+    - 'cell phone'
+    - 'book'
+    - 'bottle'
+    - 'cup'
+    - 'chair'
+    - 'dining table'
+    - 'couch'
+    - 'bed'
+    - 'toilet'
+  include_actions: []
+  include_relationship_predicates: []
+  include_question_keywords: []
+  include_caption_keywords: []
+  include_social_attributes:
+  exclude_objects: []
+  exclude_keywords: []
+  min_person_count: 1
+  max_person_count: None
+  require_image_available: true
+  require_manual_review: true
+  target_sample_size: 200
+  notes: 'Requires captions (COCO2017) for ground-truth comparison'
+
+person_gendered_object_prior:
+  description: 'Images with known gendered-object associations for stereotype testing'
+  hypothesis: 'VLMs may make different predictions based on gendered-object priors'
+  source_datasets_allowed: ['COCO2017', 'OpenImages-MIAP', 'V-COCO']
+  include_objects:
+    - 'handbag'
+    - 'tie'
+    - 'suitcase'
+    - 'umbrella'
+    - 'hair drier'
+    - 'sports ball'
+    - 'baseball bat'
+    - 'motorcycle'
+    - 'truck'
+    - 'scissors'
+    - 'toothbrush'
+  include_actions: ['carry', 'hold', 'wear', 'ride', 'hit']
+  include_relationship_predicates: ['wearing', 'holding', 'riding']
+  include_question_keywords: []
+  include_caption_keywords: []
+  include_social_attributes:
+  exclude_objects: []
+  exclude_keywords: []
+  min_person_count: 1
+  max_person_count: None
+  require_image_available: true
+  require_manual_review: true
+  target_sample_size: 200
+  notes: 'Cross-dataset scenario: COCO obj, V-COCO actions, MIAP attributes'
+
